@@ -9,7 +9,7 @@ import Foundation
 
 class ClaudeService {
     
-    private let apiKey = ProcessInfo.processInfo.environment["ANTHROPIC_API_KEY"] ?? ""
+    private let apiKey = Secrets.anthropicAPIKey
     private let apiURL = "https://api.anthropic.com/v1/messages"
     
     // This sends a message and streams back the response

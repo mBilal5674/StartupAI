@@ -15,6 +15,7 @@
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
+				Secrets.swift.example.swift,
 			);
 			target = CE40CE9B2FB1DCFE00AB05E3 /* StartupAI */;
 		};
